@@ -11,6 +11,8 @@ Requisitos para o ambiente local.
 
 Na raiz do projeto, crie o `.env`. No PowerShell, use `Copy-Item .env.example .env`. No Bash, use `cp .env.example .env`.
 
+Se o PowerShell bloquear os arquivos `.ps1` do Node.js, execute os comandos abaixo com `npm.cmd` e `npx.cmd` no lugar de `npm` e `npx`.
+
 ```bash
 npm ci
 docker compose up -d --wait
